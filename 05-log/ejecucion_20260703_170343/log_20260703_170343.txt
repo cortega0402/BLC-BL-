@@ -1,0 +1,8 @@
+****************************************
+Procesando fecha: 2026-06-19, Afiliado: 12630840
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100037)
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100038)
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100042)
+ERROR: Existe una factura cuyo monto no corresponde con lo cobrado en la pasarela para la fecha 2026-06-19 y afiliado 12630840 (Liquidación: 425.00, Facturado: 125.00)
+
+--- SE ABORTÓ LA ESCRITURA DEL ASIENTO POR ERRORES DE VALIDACIÓN ---

@@ -1,0 +1,15 @@
+--- Resumen de Procesamiento - 2026-07-03 17:03:43 ---
+
+=== 1. ALERTAS Y ADVERTENCIAS ===
+• ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100037)
+• ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100038)
+• ADVERTENCIA: NO SE ENCONTRÓ FACTURA VÁLIDA (Activo/Pagado y Aceptado) PARA TRANSACCIÓN (orderid: 100042)
+• ERROR: Existe una factura cuyo monto no corresponde con lo cobrado en la pasarela para la fecha 2026-06-19 y afiliado 12630840 (Liquidación: 425.00, Facturado: 125.00)
+• --- SE ABORTÓ LA ESCRITURA DEL ASIENTO POR ERRORES DE VALIDACIÓN ---
+
+=== 2. ASIENTOS QUE REQUIRIERON AJUSTE ===
+✓ Todos los asientos balancearon correctamente.
+
+=== 3. VERIFICACIÓN FINAL ===
+✓ ÉXITO: Todos los asientos cuadrados.
+

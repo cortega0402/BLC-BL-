@@ -1,0 +1,27 @@
+--- Verificación del archivo BLC-20260619-al-20260619.txt ---
+--- Fecha y Hora: 2026-07-06 15:13:56 ---
+
+**********
+Comprobación Asiento #1: LIQ20260619 /AFI-12630840 COMERCIO ELECTRONICO
+Monto Global LIQ (1-13): 414.78 (Crédito)
+--------------------
+Débitos:
+  - Total Facturas (1-20): 425.00
+  - Contrapartida s/IVA (8-10-010): 416.67
+  - Total Débitos: 841.67
+--------------------
+Créditos (sin LIQ):
+  - Retención IVA (1-21): 3.85
+  - Comisiones (8-10): 6.38
+  - Monto s/IVA (8-10-090): 416.67
+  - Otros (IVA Ajustes, etc. 2-30-13): 0.00
+  - Total Otros Créditos: 426.90
+--------------------
+Ajuste Neto (2-30): -0.01
+Monto Calculado (Débitos - Otros Créditos - Ajuste): 414.78
+Diferencia (Monto Global LIQ - Monto Calculado): 0.00
+Resultado: Exitoso
+***********
+
+--- Verificación completada ---
+Resumen: Todos los asientos cuadraron correctamente.

@@ -1,0 +1,8 @@
+****************************************
+Procesando fecha: 2026-06-19, Afiliado: 12630840
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA PARA TRANSACCIÓN (orderid: 100037)
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA PARA TRANSACCIÓN (orderid: 100038)
+ADVERTENCIA: NO SE ENCONTRÓ FACTURA PARA TRANSACCIÓN (orderid: 100042)
+ERROR: No se genera el asiento para la fecha 2026-06-19 y afiliado 12630840 debido a que existen facturas faltantes o descuadradas.
+
+--- SE ABORTÓ LA ESCRITURA DEL ASIENTO POR ERRORES DE VALIDACIÓN ---

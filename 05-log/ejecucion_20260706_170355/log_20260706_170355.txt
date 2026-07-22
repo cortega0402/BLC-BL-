@@ -1,0 +1,12 @@
+****************************************
+Procesando fecha: 2026-06-19, Afiliado: 12630840
+INFO: Diferencia de redondeo tolerable (-0.00)
+
+--- Verificación de Comisión Bancaria ---
+Monto calculado: 6.38
+Monto liquidado: 6.38
+Diferencia: 0.00
+OK: Comisión Bancaria coincide exactamente.
+
+--- Escribiendo archivo contable ---
+--- Fin de escritura ---

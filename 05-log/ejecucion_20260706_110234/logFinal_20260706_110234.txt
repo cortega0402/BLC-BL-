@@ -1,0 +1,10 @@
+--- Verificación Final de BLC-20260619-al-20260619.txt ---
+
+****************************************
+Asiento #1: LIQ20260619 /AFI-12630840 COMERCIO ELECTRONICO
+Monto Global LIQ: 414.78
+Monto Calculado: 414.78
+Diferencia: 0.00
+Resultado: OK - Exitoso
+
+--- Verificación Final completada ---
